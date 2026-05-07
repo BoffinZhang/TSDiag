@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing / Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets / Tokens (NEVER commit these)
+hg_token.txt
+upload_dataset.py
+PaperWrite/review_token.txt
+*.secret
+.env
+
+# Large generated data (regenerate with generate_dataset.py)
+dataset/
+
+# Experiment results (regenerate with experiments/run_full_v4.py)
+experiments/results/
+
+# Generated figures (regenerate with PaperWrite/generate_figs_v4.py)
+PaperWrite/figs/
+PaperWrite/figs_backup/
+experiments/figs/
+experiments/figs_v2/
+
+# LaTeX build artifacts
+PaperWrite/*.aux
+PaperWrite/*.bbl
+PaperWrite/*.blg
+PaperWrite/*.log
+PaperWrite/*.out
+PaperWrite/*.synctex.gz
+PaperWrite/*.fdb_latexmk
+PaperWrite/*.fls
+PaperWrite/*.pdf
+
+# External dependencies (clone separately)
+Time-Series-Library/
+SynTSBench/
+
+# Submission archives
+*.zip
+
+# Reference papers (copyrighted)
+reference_papers/
+
+# Internal research plans and notes (not for public release)
+research_plan*.md
+research_idea*.md
+plan.md
+review_v1.txt
+notebooks/
+experiments/experiment_report*.md
+experiments/补充实验.md
+
+# Misc
+*.bak
+*~
